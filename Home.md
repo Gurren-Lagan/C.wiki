@@ -1,0 +1,1 @@
+Hi everybody, i'm just here try to understand C :v
